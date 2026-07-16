@@ -1,0 +1,6 @@
+node_modules
+dist
+vouchers.db
+vouchers.db-*
+*.log
+.env
